@@ -1,0 +1,15 @@
+<div class="main">
+  <div nz-row>
+    <div nz-col nzSpan="24" style="margin-bottom: 24px;">
+      <span style="margin: 20px;" *ngFor="let tests of test">
+        <nz-card [nzBordered]="true" class="test" nzTitle="{{tests.title}}">
+          <p><strong>Time:</strong> {{getFormattedTime(tests.time)}}</p>
+          <p><strong>Description:</strong> {{tests.description}}</p>
+
+          <button nz-button nzType="primary" routerLink="/user/take-test/{{tests.id}}">Start Test</button>
+
+        </nz-card>
+      </span>
+    </div>
+  </div>
+</div>
